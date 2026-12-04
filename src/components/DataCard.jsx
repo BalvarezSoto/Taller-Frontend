@@ -80,7 +80,7 @@ export default function DataCard({ holiday, onSelectHoliday }) {
           {holiday.inalienable ? (
             <Chip
               label="Irrenunciable"
-              color="default"
+              color="error"
               size="small"
               sx={{ fontWeight: 700 }}
             />

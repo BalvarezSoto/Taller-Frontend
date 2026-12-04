@@ -2,24 +2,20 @@ import { useNavigate } from 'react-router-dom';
 import { useData } from '../context/DataContext.jsx';
 import HomeView from '../components/HomeView.jsx';
 
-/**
- * Datos de identificación de los integrantes del grupo.
- * Reemplazar los placeholders de Rol USM y Correo antes de la entrega final.
- */
 const TEAM_MEMBERS = [
   {
     fullName: 'Bastián Antonio Álvarez Soto',
     initials: 'BA',
     roleLabel: 'Integrante · Desarrollo Frontend & BFF',
-    rolUsm: '[REEMPLAZAR_ROL_USM]',
-    email: '[REEMPLAZAR_CORREO]@usm.cl',
+    rolUsm: '202329802-6',
+    email: 'balvarez@usm.cl',
   },
   {
-    fullName: 'Eduardo Alfonso Guerra Lobo',
+    fullName: 'Eduardo Alfonso Guerra Lobos',
     initials: 'EG',
     roleLabel: 'Integrante · Desarrollo Frontend & BFF',
-    rolUsm: '[REEMPLAZAR_ROL_USM]',
-    email: '[REEMPLAZAR_CORREO]@usm.cl',
+    rolUsm: '202329849-2',
+    email: 'eguerra@usm.cl',
   },
 ];
 

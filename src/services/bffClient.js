@@ -17,6 +17,6 @@ const httpClient = axios.create({
 
 export async function fetchHolidaysFromBff({ simulateFallback = false } = {}) {
   const params = simulateFallback ? { fallback: 'true' } : undefined;
-  const response = await httpClient.get('/feriados', { params });
+  const response = await httpClient.get('/holidays', { params });
   return response.data;
 }

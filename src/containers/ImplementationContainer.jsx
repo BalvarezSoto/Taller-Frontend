@@ -90,7 +90,8 @@ export default function ImplementationContainer() {
   };
 
   const handleRequestSort = (property) => {
-    setOrderDirection('asc');
+    const isAsc = orderBy === property && orderDirection === 'asc';
+    setOrderDirection(isAsc ? 'desc' : 'asc');
     setOrderBy(property);
   };
 
